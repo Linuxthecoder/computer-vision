@@ -74,10 +74,10 @@ Python · OpenCV · NumPy · Matplotlib · Ultralytics YOLO · SciPy · Pillow
 
 Computer Vision · Object Detection & Tracking · Autonomous Driving · Warehouse Safety · Port Logistics · Industrial AI
 
----
+## Author
 
-> **Disclaimer:** These projects are built for educational, research, and demonstration purposes only. They are not intended for autonomous vehicle deployment, industrial safety certification, logistics operations, or real-world decision making.
+**Linuxthecoder** — [https://github.com/Linuxthecoder](https://github.com/Linuxthecoder)
 
 ## License
 
-MIT License
+MIT License — see [LICENSE](LICENSE)
